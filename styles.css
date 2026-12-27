@@ -1,0 +1,283 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #202b3c;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: 40px auto;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.welcome {
+    color: #64748b;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.header h1 {
+    font-size: 34px;
+    color: #172554;
+    margin: 5px 0;
+}
+
+.subtitle {
+    color: #718096;
+}
+
+.date-box {
+    background: white;
+    padding: 16px 24px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000008;
+}
+
+.date-box span {
+    display: block;
+    color: #8492a6;
+    font-size: 11px;
+}
+
+.date-box strong {
+    color: #334155;
+}
+
+/* Summary Cards */
+.summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.summary-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    border-left: 4px solid #6478e8;
+    box-shadow: 0 3px 12px #00000008;
+}
+
+.summary-card span {
+    color: #718096;
+    font-size: 14px;
+}
+
+.summary-card h2 {
+    font-size: 28px;
+    color: #243b6b;
+    margin-top: 5px;
+}
+
+/* Task Form */
+.task-form {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    margin-bottom: 30px;
+    box-shadow: 0 3px 12px #00000008;
+}
+
+.task-form h2,
+.tasks-heading h2 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.task-form form {
+    display: flex;
+    align-items: end;
+    gap: 15px;
+}
+
+.form-group {
+    flex: 1;
+    min-width: 0;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dce2ec;
+    border-radius: 7px;
+    background: white;
+    font-size: 14px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 7px;
+    font-size: 13px;
+}
+
+.add-btn {
+    background: #5268db;
+    color: white;
+    padding: 13px 20px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Task Section */
+.tasks-section {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px #00000008;
+}
+
+.tasks-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.tasks-heading h2 {
+    margin-bottom: 2px;
+}
+
+.tasks-heading p {
+    color: #8492a6;
+    font-size: 13px;
+}
+
+/* Filter Buttons */
+.filters {
+    display: flex;
+    gap: 8px;
+}
+
+.filter-btn {
+    background: #f1f4fa;
+    color: #526078;
+    padding: 9px 16px;
+}
+
+.active-filter {
+    background: #5268db;
+    color: white;
+}
+
+/* Individual Tasks */
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 10px;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.task-item:last-child {
+    border-bottom: none;
+}
+
+.task-item input {
+    width: 17px;
+    height: 17px;
+    accent-color: #5268db;
+    flex-shrink: 0;
+}
+
+.task-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.task-info h3 {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.due-date {
+    color: #8995a7;
+    font-size: 12px;
+}
+
+/* Priority Labels */
+.priority {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.high {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.medium {
+    background: #b89e34;
+    color: #b45309;
+}
+
+.low {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+/* Completed Tasks */
+.completed-task .task-info h3 {
+    text-decoration: line-through;
+    color: #9ca3af;
+}
+
+.completed-task .due-date {
+    text-decoration: line-through;
+}
+
+/* Edit and Delete */
+.task-actions {
+    display: flex;
+    gap: 7px;
+}
+
+.edit-btn {
+    background: #e8edff;
+    color: #5268db;
+    padding: 8px 12px;
+}
+
+.delete-btn {
+    background: #feecec;
+    color: #dc4545;
+    padding: 8px 12px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    color: #8995a7;
+    font-size: 13px;
+    padding: 25px 0;
+}
